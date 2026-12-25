@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: dvc
-  version: "3.67.1"
+  version: "3.68.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 0a941016a10ac8c99b5342e5a964c9bff29c191f7b3539ff3e04910d828f82ab
+  sha256: 0adbec0ab6d6bf1fb4cd4bdabd96191d3b5aa7d2805b385953cefa35fadd2631
   patches:
     - build.patch
 
